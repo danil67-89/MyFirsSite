@@ -1,0 +1,9 @@
+{
+  "name":"server",
+"version":"1.0.0",
+"description":"My Future website server",
+"main":"server.js",
+"scripts":{
+  "dotenv":"^16.0.0"
+}
+}
