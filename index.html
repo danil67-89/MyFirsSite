@@ -1,0 +1,700 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Future</title>
+<style> .hero {
+    max-width: 1000px;
+    margin: 100px auto;
+    padding: 60px 30px;
+    text-align: center;
+}
+.hero h2 {
+    font-size: 46px;
+    color: #22d3ee;
+    margin-bottom: 25px;
+}
+.hero p {
+    font-size: 18px;
+    line-height: 1.8;
+    color: #94a3b8;
+}
+.my-button {
+background: #06b6d4;
+color: #07111f;
+border: none;
+padding: 14px 28px;
+border-radius: 10px;
+font-size: 16px;
+font-weight: bold;
+cursor: pointer;
+transition: 0.3s;
+}
+.my-button:hover {
+    background: #22d3ee;
+    transform: translateY(-3px);
+    box-shadow: 0 8px 25px #06b6d455;
+}
+.project-card { 
+    #my-projects { 
+        display:flex;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 20px; }
+    background-color: #1e293b;
+    padding: 20px;
+    border-radius: 15px;
+    margin: 20px auto;
+    max-width: 400px;
+    text-align: center;
+}
+.project-card h3 { 
+    color: 00bcd4;
+}
+.project-card p { 
+    color: white;
+}
+    .light-theme { 
+        background-color: white;
+        color:black;
+         }
+         .light-theme h1 { 
+            color:rgb(42, 23, 128);
+             }
+    .my-button { 
+        background-color: #16d0e9fb;
+        color: rgb(235, 240, 236);
+        padding: 12px 25px;
+        border: none;
+        border-radius: 10px;
+        cursor: pointer;
+        transition: 0.3s;
+         }
+         .my-button:hover  { 
+            background-color: #008c9e;
+            transform: scale(1.05);
+             }
+    .my-photo { 
+        width:380px;
+        height:380px;
+        object-fit:cover;
+        border-radius:20px;
+        transition:0.3s;
+         } 
+         .my-photo:hover { 
+            transform: scale(1.1);
+             }
+    * {
+        box-sizing: border-box;
+    }
+
+    body {
+        margin: 0;
+        font-family: Arial, sans-serif;
+        background: #0f172a;
+        color: white;
+    }
+
+    header {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 20px 10%;
+        background: #1e293b;
+    }
+
+    header h2 {
+        color: #38bdf8;
+    }
+
+    nav a {
+        color: white;
+        text-decoration: none;
+        margin-left: 20px;
+    }
+
+    .hero {
+        text-align: center;
+        padding: 100px 20px;
+    }
+
+    .hero h1 {
+        font-size: 45px;
+        color: #38bdf8;
+    }
+
+    .hero p {
+        font-size: 19px;
+        color: #cbd5e1;
+    }
+
+    button {
+        padding: 14px 28px;
+        border: none;
+        border-radius: 10px;
+        background: #38bdf8;
+        cursor: pointer;
+        font-size: 16px;
+        transition: 0.3s;
+    }
+
+    button:hover {
+        transform: scale(1.08);
+        background: #0ea5e9;
+    }
+
+    .about {
+        text-align: center;
+        padding: 50px 20px;
+        background: #1e293b;
+    }
+
+    footer {
+        text-align: center;
+        padding: 25px;
+        color: #94a3b8;
+    }
+
+@media (max-width: 600px) {
+header {
+flex-direction: column;
+gap: 10px;
+padding: 15px;
+}
+
+nav a {
+    margin: 0 8px;
+    font-size: 14px;
+}
+
+.hero {
+    padding: 65px 15px;
+}
+
+.hero h1 {
+    font-size: 30px;
+}
+
+.hero p {
+    font-size: 16px;
+}
+}
+.skills {
+    padding: 50px 20px;
+    text-align: center;
+}
+
+.cards {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin-top: 30px;
+}
+
+.skill-card {
+    background: #1e293b;
+    padding: 25px;
+    border-radius: 15px;
+    width: 220px;
+    transition: 0.3s;
+}
+
+.skill-card:hover {
+    transform: translateY(-8px);
+    background: #334155;
+}
+
+.skill-card h3 {
+    color: #38bdf8;
+} 
+.navbar { 
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding:20px 40px;
+    background-color: #1e293b;
+     }
+     .logo { 
+        color: #00bcd4;
+         }
+         .nav-links { 
+            display: flex;
+            gap: 25px;
+            list-style: none;
+             }
+             .nav-links a { 
+                color: white;
+                text-decoration: none;
+                transition: 0.3s;
+                 }
+                 .nav-links a:hover { 
+                    color: #00bcd4;
+                     }
+      
+    @media(max-width:768px) {
+        .navbar {
+            flex-direction: column;
+            gap:15px;
+            padding:15px;
+        } 
+        .nav-links{
+            flex-wrap: wrap;
+           justify-self:center;
+            gap:15px;
+        }
+        .project-card {
+          width:90%;
+        }
+    }
+     #contacts {
+        text-align: center;
+        padding: 50px 20px;
+        background-color: #1e293b;
+        margin-top: 30px;
+        border-radius: 15px;
+     } 
+     #contacts h2 {
+        color: #00bcd4;
+     } 
+     .projects-card {
+        opacity:1;
+    transform:translateY(30px);
+    transition: opacity 0.7, transform 0.7;
+    } 
+    .project-card.show { 
+        opacity: 1;
+        transform: translateY(0);
+    }  
+   #contactForm {
+    max-width: 400px;
+    margin: 25px auto;
+    display: flex;
+    flex-direction: column;
+    gap:15px;
+   } 
+   #contactForm input,
+   #contactForm textarea {
+    padding:14px;
+    border: 2px solid #00bcd4;
+    border-radius: 10px;
+    background-color: #1e293b;
+    color: white;
+    font-size: 16px;
+   }
+   #contactForm textarea {
+    min-height: 120px;
+    resize: vertical;
+   }
+   #contactForm input:focus,
+   #contactForm textarea:focus {
+    outline: none;
+    border-color: white;
+   }
+   /* Общие настройки */
+   * {
+    box-sizing: border-box;
+    }
+    html {
+        scroll-behavior: smooth;
+     }
+     body {
+        margin: 0;
+        background: #0b1120;
+        color: #e2e8f0;
+        font-family:Arial, sans-serif;
+     }
+     /* Шапка сайта*/
+     header { 
+        background: #111c30;
+        padding: 20px 40px;
+        border-bottom: 1pxsolid #24344d;
+     }
+     .navbar {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        max-width: 1200px;
+        margin: auto;
+      }
+      .logo {
+        color: #22d3ee;
+        font-size: 28px; 
+        margin: 0;
+      }
+     .nav-links {
+        display: flex;
+        gap: 30px;
+        list-style: none;
+        margin: 0;
+        padding: 0;
+      }
+      .nav-links a {
+    color: #e2e8f0;
+    text-decoration: none;
+    transition: 0.3s;
+       }
+       .nav-links a:hover {
+        color: #22d3ee; 
+       }
+     #my-projects {
+    max-width: 1100px;
+    margin: 80px auto;
+    padding: 20px;
+    text-align: center;
+}
+
+#my-projects h2 {
+    color: #22d3ee;
+    font-size: 36px;
+    margin-bottom: 35px;
+}
+
+.project-card {
+    display: inline-block;
+    width: 30%;
+    min-height: 180px;
+    vertical-align: top;
+    background: #111c30;
+    border: 1px solid #24344d;
+    border-radius: 15px;
+    padding: 25px;
+    margin: 10px;
+    transition: 0.3s;
+}
+
+.project-card:hover {
+    transform: translateY(-8px);
+    border-color: #22d3ee;
+    box-shadow: 0 10px 30px #06b6d422;
+}
+
+.project-card h3 {
+    color: #22d3ee;
+}
+
+.project-card p {
+    color: #94a3b8;
+    line-height: 1.6;
+}
+ .about {
+    max-width:1100px;
+    margin:80px auto;
+    padding:20px;
+    text-align:center;
+  }
+  .about h2 {
+    color:#22d3ee;
+    font-size:36px;
+    margin-bottom:30px;
+   }
+   .cards {
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:20px;
+    }
+    .skill-card  { 
+        width:250px;
+        padding:25px;
+        background: #111c30;
+        border:1px solid #24344d;
+        border-radius:15px;
+        transition:0.3s;
+    }
+    .skill-card:hover {
+        transform: translateY(-8px);
+        border-color: #22d3ee;
+        box-shadow: 0 10px 30px #06b6d422;
+    }
+    .skill-card h3 {
+        color:#22d3ee;
+    }
+    .skill-card p {
+        color:#94a3b8;
+        line-height:1.6;
+    }
+    #contacts {
+        max-width: 700px;
+        margin:80px auto;
+        padding: 30px 20px;
+        text-align:center;
+    }
+    #contacts h2 {
+        color:#22d3ee;
+        font-size:36px;
+        margin-bottom: 30px'
+    }
+    #contactForm {
+        display:flex;
+        flex-direction:column;
+        gap:15px;
+    }
+    #contactForm input,
+    #contactForm textarea {
+        width:100%;
+        padding:15px;
+        background:#111c30;
+        color:#e2e8f0;
+        border:1px solid #24344d;
+        border-radius:10px;
+        font-size:16px;
+      }
+      #contactForm input:focus,
+      #contactForm textarea:focus {
+        outline:none;
+        border-color:#22d3ee;
+      }
+      #contactForm textarea {
+        min-height:130px;
+        resize: vertical;
+      }
+      #contactForm button {
+        padding:14px;
+        background:#06b6d4;
+        color:#07111f;
+        border:none;
+        border-radius:10px;
+        font-weight:bold;
+        cursor:pointer;
+  }
+@media (max-width:768px) {
+    header {
+        padding:15px;
+    }
+    .navbar {
+        flex-direction: column;
+        gap:20px;
+    }
+    .nav-links {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap:15px;
+    }
+    .hero {
+        margin:40px auto;
+        padding:30px 15px;
+    }
+    .hero h2 {
+        font-size:32px;
+    }
+    .project-card {
+        width:100%;
+        margin:10px 0;
+    }
+    .about,
+    #my-projects,
+    #contacts{
+        margin: 40px auto;
+        padding: 15px;
+    }
+    .skill-card{
+        width:100%;
+    }
+}
+.project-card,
+.skill-card {
+    opacity:0;
+    transform:translateY(30px);
+    transition:opacity 0.7s ease,
+    transform 0.7s ease;
+}
+.project-card.show,
+.skill-card.show {
+    opacity:1;
+    transform:translateY(0);
+}
+button {
+    transition: all 0.3s ease;
+}
+button:hover {
+    transform:translateY(-3px);
+    box-shadow: 0 8px 20px #06b6d455;
+}
+button:active {
+    transform: scale(0.96);
+}
+.site-footer {
+    margin-top:80px;
+    padding:40px 20px;
+    text-align:center;
+    background:#111c30;
+    border-top: 1px solid #24344d;
+}
+.site-footer h3 {
+    color:#22d3ee;
+    font-size:26px;
+}
+.site-footer p {
+    color:#94a3b8;
+    margin: 10px 0;
+}
+
+</style>
+</head>
+<body> 
+<header>
+    <nav class="navbar">
+        <h2 class="logo">My Future</h2>
+        <ul class="nav-links">
+            <li><a
+                href="#home">Главная</a></li>
+                <li><a href="#my-projects">Мои проекты</a></li>
+                <li><a
+                    href="#contacts">Контакты</a></li>
+        </ul>
+    </nav>
+</header>
+    <img src="images/1234.jpg" alt="Моя фотография" class="my-photo">
+    
+
+     <a href="#home">Вернуться наверх</a>
+
+<section class="hero" id="home">
+    <h2 id="myText">Мой путь в программирование</h2>
+    <p> я решил заняться программирование потому что хочу сделать свое будущее более надежным и состоятельным </p>
+    <p>Мой путь в мир программирования начинается здесь.</p>
+
+    <button class="my-button" onclick="changeBackground()">
+         Сменить тему 
+        </button>
+
+</section>
+
+<section id="my-projects"> 
+    <h2>Мои проекты</h2>
+    <div class="project-card">
+        <h3>Мой первый сайт</h3>
+        <p>Это мой первый проект на HTML,CSS и JavaScript.</p>
+    </div>
+    <div class="project-card">
+        <h3>Мой второй сайт</h3>
+        <p>Мой новый проект.</p>
+    </div>
+    <div class="project-card">
+        <h3>Мой третий сайт</h3>
+        <p>Я продолжаю учиться программировать.</p>
+    </div>
+    </section>
+<section class="about" id="about">
+    <h2>Обо мне</h2>
+    <p>Я учусь создавать сайты и развиваться в IT.</p>
+
+<div class="cards">
+    <div class="skill-card">
+        <h3>HTML</h3>
+        <p>Создаю структуру сайтов.</p>
+    </div>
+
+    <div class="skill-card">
+        <h3>CSS</h3>
+        <p>Делаю сайты красивыми.</p>
+    </div>
+
+    <div class="skill-card">
+        <h3>JavaScript</h3>
+        <p>Добавляю интерактивность.</p>
+    </div>
+    </div>
+ </section>
+<footer class="site-footer">
+    <h3>My Future</h3>
+    <p>Мой путь в мир веб-разработки.</p>
+    <p>Copyright 2026 My Future. Все права защищены.</p>
+    </footer>
+<h2> Моя первая цель</h2>
+<h2> мой умения </h2>
+<p>Я изучаю HTML и CSS,чтобы создавать сайты.</p>
+<p>В будущем я хочу стать хорошим разработчиком</p>
+ <section id="contacts">
+    <h2>Контакты</h2>
+    <p>Спасибо, что посетили мой сайт!</p>
+    <p>Я продолжаю изучать веб-разработку.</p>
+    <form id="contactForm">
+        <input
+        type="text"
+        name="name"
+        placeholder="Твое имя"
+        required
+        >
+        <input
+        type="email"
+        name="email"
+        placeholder="Твоя почта"
+        required
+        >
+        <textarea
+        name="message"
+        placeholder="Твое сообщение"
+        required
+        ></textarea>
+        <button class="my-button"
+        type="submit">
+    отправить
+</button>
+</form>
+<script>
+    function changeTheme() { 
+        document.body.classList.toggle("light-theme");
+         }
+    function changeBackground()  { 
+        document.body.style.backgroundColor = "black";
+         }
+function changeText() {
+   let title = document.getElementById("myText");
+   title.textContent = "Я учусь программировать!";
+   title.style.color = "red";
+     }
+
+    function showMessage() {
+        alert("добро пожаловать на мой сайт!");
+    }
+ const cards = document.querySelectorAll(".project-card");  
+ const form = document.getElementById("contactForm");
+
+form.addEventListener("submit", async function(event) {
+event.preventDefault();
+
+const formData = new FormData(form);
+
+try {
+    const response = await fetch("http://localhost:3000/contact", {
+        method: "POST",
+        headers: {
+            "Content-Type": "application/x-www-form-urlencoded"
+        },
+        body: new URLSearchParams(formData)
+    });
+
+    const result = await response.text();
+    alert(result);
+
+    if (!response.ok) {
+        return;
+    }
+
+    form.reset();
+
+} catch (error) {
+    alert("Не удалось связаться с сервером.");
+    console.error(error);
+}
+});
+  const animatedCards = document.querySelectorAll(
+    ".project-card, .skill-card"
+  );
+  const observer = new
+  IntersectionObserver((entries) => {
+    entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+            entry.target.classList.add("show");
+        }
+    });
+  });
+  animatedCards.forEach((card) => {
+    observer.observe(card);
+  });
+    </script> 
+    </body>
+</html>
