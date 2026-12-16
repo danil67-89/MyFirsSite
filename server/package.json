@@ -4,7 +4,6 @@
 "description":"My Future website server",
 "main":"server.js",
 "scripts":{
-  "dotenv":"^16.0.0"
 }
 ,"dependencies": {
   "dotenv":"^16.0.0",
