@@ -2,7 +2,7 @@ const http = require("http");
 const fs = require("fs")
 const path = require("path") 
  require("dotenv").config({
-    path: require("path").join(__dirname,".env")
+    path: path.join(__dirname,".env")
  });
 const nodemailer = require("nodemailer");
 const transporter =
@@ -93,11 +93,11 @@ const server = http.createServer((req,
                         "utf8",
                         (err) => {
                             if (err) {
-                                console.log("Сообщение сохранено в файл!");
-                            }
-                        }
-                    
-                    );
+                                console.log("Ошибка сохранения:",
+                                            err);
+                            } else {
+                             console.log("Сообщение сохранено в файл!");
+                            };
                     res.writeHead(200, {
                         "content-Type":
                         "text/plain; charset=utf-8",
