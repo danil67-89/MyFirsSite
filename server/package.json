@@ -6,4 +6,7 @@
 "scripts":{
   "dotenv":"^16.0.0"
 }
+,"dependencies": {
+  "dotenv":"^16.0.0",
+  "nodemailer":"^6.0.0"
 }
