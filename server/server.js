@@ -80,7 +80,7 @@ const server = http.createServer((req,
                             console.log("Письмо успешно отправлено!");
                         })
                              .catch((err) => {
-                                console.log("Ошибка отправки письма:", err.message);
+                                console.log("SMTP ERROR:",err);
                         });
                     const text = `Имя: ${name}
                     Почта: ${email}
